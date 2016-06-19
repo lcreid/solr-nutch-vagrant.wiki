@@ -12,4 +12,4 @@ It should also be somewhat faster to start additional boxes once you've download
 * Simplify the Solr and Nutch configuration files to do the minimum needed for the demo or testing. This will probably be version 1.1
 
 ## What Was Hard
-[Hard Stuff]()
+[Hard Stuff](Hard-Stuff)
