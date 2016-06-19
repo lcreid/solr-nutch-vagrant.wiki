@@ -1,4 +1,6 @@
 # Introduction
+[Edit: These notes were made before I learned Packer, and with less understanding of how to build base boxes. This section is preserved as a reminder about what I was thinking. I also want to follow up on a couple of the "before you package the box" notes, to see if the Packer post-processor does them.]
+
 These are rough notes about creating a Vagrant base box for VirtualBox, once you've built a working Vagrant machine in VirtualBox.
 
 # Background
