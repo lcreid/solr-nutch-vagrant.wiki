@@ -10,8 +10,9 @@ Solr changes a lot of this from release-to-release, it seems. Ugh. As in ugly. F
 * From the `README.txt`, I believe the default configuration for Jetty is in the `example/solr/solr.xml` directory.
 * Lucene is like the index itself. Lucene is where the terms "document", "field", "term", and "index" come from.
 
-For Solr 6.x.6:
+For Solr 6.x.y:
 * Who knows how to start? Jetty now doesn't start easily by itself. It seems to want more parameters. The Solr start script is still a big cluster.
+* OK. The new start-up script seems to be a little better, or better documented, or both.
 * You start the server, then create the core (for single instance), or collection (for cloud).
 * Start the server with the Solr home directory option to set where collections will be kept (but there has to be a `solr.xml` file there first):
 ```
@@ -27,7 +28,7 @@ For Solr 6.x.6:
 ```
 
 ## Solr Setup
-It sounds like Solr will start with no configuration, and give you a core called `collection1` by default. I wonder if Nutch could populate that?
+It sounds like Solr will start with no configuration, and give you a core called `collection1` by default. I wonder if Nutch could populate that? That doesn't seem to happen in the latest version.
 
 Each Solr core will have a `conf` directory and a `data` directory, according to the book.
 
@@ -45,4 +46,6 @@ java -DSTOP.PORT=7983 -DSTOP.KEY=solrrocks -jar $DIST_DIR/start.jar --stop
 ## Vagrant-Specific
 * The start-up waits for the `/vagrant` directory to be mounted.
 * Provisioning has to populate `/vagrant` with a `solr` directory.
-* If no `/vagrant/solr/solr.xml` config file, Solr starts with a single core called `collection1`.
+* If no `/vagrant/solr/solr.xml` config file, Solr starts with a single core called `collection1` -- doesn't seem to be true for Solr 6.4.2.
+
+## Nutch
